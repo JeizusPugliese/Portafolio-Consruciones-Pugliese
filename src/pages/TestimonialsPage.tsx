@@ -29,7 +29,7 @@ export default function TestimonialsPage() {
         eyebrow="Testimonios"
         title="La reputación correcta se construye tanto en la obra como en la relación con el cliente."
         description="La confianza se valida en la experiencia completa: claridad comercial, decisiones técnicas, cumplimiento y respuesta durante la ejecución."
-        image="/images/imagen7.jpg"
+        image="/images/casa-campestre-3-01.jpg"
         metrics={trustStats}
         actions={[
           { label: 'Ver portafolio', to: '/portafolio' },

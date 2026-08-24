@@ -12,7 +12,7 @@ export default function ProcessPage() {
         eyebrow="Proceso"
         title="Un método de trabajo que convierte incertidumbre en un proyecto más defendible."
         description="En construcción, la confianza no se genera con discurso. Se genera cuando alcance, presupuesto, cronograma y decisiones tienen una estructura visible."
-        image="/images/construccion2.jpg"
+        image="/images/casa-campestre-2-02.jpg"
         metrics={[
           { value: '4', label: 'etapas principales' },
           { value: '1', label: 'dirección integral' },

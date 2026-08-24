@@ -168,8 +168,8 @@ export default function ProjectDetailPage() {
         <div className="container">
           <SectionHeading
             eyebrow="Galería"
-            title="Imágenes integradas a una presentación más editorial del caso."
-            description="Se reutilizan assets existentes donde aportan valor, con una composición más consistente y cuidada."
+            title="Registro fotográfico de la obra."
+            description="Recorre las diferentes etapas, detalles y espacios documentados en este proyecto."
           />
           <div className="grid gap-5 md:grid-cols-2">
             {project.gallery.map((image, index) => (

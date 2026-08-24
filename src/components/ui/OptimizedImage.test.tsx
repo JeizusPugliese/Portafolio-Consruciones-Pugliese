@@ -6,7 +6,7 @@ describe('OptimizedImage', () => {
   it('renders responsive image attributes for non-critical images', () => {
     render(
       <OptimizedImage
-        src="/images/casa.jpg"
+        src="/images/casa-campestre-1-01.jpeg"
         alt="Casa terminada por Construcciones Pugliese"
         width={1599}
         height={899}
@@ -28,7 +28,7 @@ describe('OptimizedImage', () => {
   it('prioritizes the main hero image without lazy loading', () => {
     render(
       <OptimizedImage
-        src="/images/imagen5.jpg"
+        src="/images/casa-campestre-3-01.jpg"
         alt="Edificio corporativo terminado"
         width={1599}
         height={899}

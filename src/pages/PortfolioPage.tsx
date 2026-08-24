@@ -8,10 +8,8 @@ import projects from '../data/projects';
 
 const filters = [
   { value: 'all', label: 'Todos' },
-  { value: 'residencial', label: 'Residencial' },
-  { value: 'comercial', label: 'Comercial' },
-  { value: 'industrial', label: 'Industrial' },
-  { value: 'especial', label: 'Especiales' },
+  { value: 'residencial', label: 'Casas campestres' },
+  { value: 'especial', label: 'Sitios recreativos' },
 ];
 
 export default function PortfolioPage() {
@@ -29,13 +27,13 @@ export default function PortfolioPage() {
     <>
       <PageHero
         eyebrow="Portafolio"
-        title="Casos de estudio organizados con criterio editorial, no una simple lista de fotos."
-        description="Cada proyecto se presenta como caso de estudio: alcance, contexto, desafíos, solución técnica y resultados para entender el valor construido."
-        image="/images/imagen4.jpg"
+        title="Obras campestres construidas en La Bonga, Sabanagrande."
+        description="Conoce casas campestres y espacios recreativos ejecutados por Construcciones Pugliese, con fotografías reales de cada obra y de su proceso constructivo."
+        image="/images/casa-campestre-3-01.jpg"
         metrics={[
-          { value: '6', label: 'proyectos destacados' },
-          { value: '4', label: 'tipologías' },
-          { value: '100%', label: 'navegación conectada' },
+          { value: '4', label: 'proyectos documentados' },
+          { value: '3', label: 'casas campestres' },
+          { value: '1', label: 'sitio recreativo' },
         ]}
         actions={[
           { label: 'Hablar con el equipo', to: '/contacto' },
@@ -47,8 +45,8 @@ export default function PortfolioPage() {
         <div className="container">
           <SectionHeading
             eyebrow="Explorar"
-            title="Selecciona una tipología y navega proyectos con una lectura más clara."
-            description="La organización por categorías mejora la lectura del portafolio y ayuda a conectar cada caso con el tipo de cliente adecuado."
+            title="Explora cada obra y su registro fotográfico."
+            description="Los proyectos están organizados por tipo de construcción para que puedas revisar viviendas, zonas sociales y etapas de ejecución con mayor claridad."
           />
           <Reveal className="mb-8">
             <FilterTabs items={filters} active={activeFilter} onChange={setActiveFilter} />

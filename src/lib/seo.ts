@@ -21,7 +21,7 @@ export type JsonLdObject = {
   [key: string]: JsonLdValue;
 };
 
-const defaultImage = `${siteUrl}/images/imagen5.jpg`;
+const defaultImage = `${siteUrl}/images/casa-campestre-1-01.jpeg`;
 
 const staticSeo: Record<string, Omit<RouteSeo, 'canonical'>> = {
   '/': {
@@ -35,49 +35,49 @@ const staticSeo: Record<string, Omit<RouteSeo, 'canonical'>> = {
     title: 'Servicios de construcción, preconstrucción y gerencia de obra | Construcciones Pugliese',
     description:
       'Servicios integrados de preconstrucción, construcción residencial, infraestructura industrial, remodelaciones críticas y gerencia de obra para proyectos de alto valor.',
-    image: `${siteUrl}/images/construccion.jpg`,
+    image: `${siteUrl}/images/casa-campestre-2-03.jpg`,
     type: 'website',
   },
   '/portafolio': {
     title: 'Portafolio de proyectos residenciales, comerciales e industriales | Construcciones Pugliese',
     description:
       'Casos de estudio de Construcciones Pugliese con alcance, desafíos, soluciones y resultados en vivienda, espacios corporativos, industria e institucional.',
-    image: `${siteUrl}/images/imagen4.jpg`,
+    image: `${siteUrl}/images/casa-campestre-3-01.jpg`,
     type: 'website',
   },
   '/proceso': {
     title: 'Proceso de trabajo y control de obra | Construcciones Pugliese',
     description:
       'Metodología de Construcciones Pugliese para diagnosticar, presupuestar, ejecutar, controlar y entregar proyectos con trazabilidad técnica.',
-    image: `${siteUrl}/images/construccion2.jpg`,
+    image: `${siteUrl}/images/casa-campestre-2-02.jpg`,
     type: 'website',
   },
   '/testimonios': {
     title: 'Testimonios de clientes | Construcciones Pugliese',
     description:
       'Experiencias de clientes que destacan control técnico, comunicación clara, cumplimiento y calidad en proyectos de construcción y remodelación.',
-    image: `${siteUrl}/images/imagen7.jpg`,
+    image: `${siteUrl}/images/casa-campestre-3-01.jpg`,
     type: 'website',
   },
   '/nosotros': {
     title: 'Sobre Construcciones Pugliese | Trayectoria y equipo',
     description:
       'Conoce la trayectoria, valores y equipo de Construcciones Pugliese, una firma enfocada en dirección técnica, confianza y ejecución responsable.',
-    image: `${siteUrl}/images/imagen 6.jpg`,
+    image: `${siteUrl}/images/casa-campestre-1-07.jpeg`,
     type: 'website',
   },
   '/faq': {
     title: 'Preguntas frecuentes sobre construcción y presupuestos | Construcciones Pugliese',
     description:
       'Respuestas sobre proyectos llave en mano, presupuestos, plazos, seguimiento remoto, garantías y postventa con Construcciones Pugliese.',
-    image: `${siteUrl}/images/imagen8.jpg`,
+    image: `${siteUrl}/images/sitio-recreativo-01.jpeg`,
     type: 'website',
   },
   '/contacto': {
     title: 'Contacto y solicitud de presupuesto | Construcciones Pugliese',
     description:
       'Contacta a Construcciones Pugliese para evaluar alcance, presupuesto, cronograma y próximos pasos de tu proyecto residencial, corporativo o industrial.',
-    image: `${siteUrl}/images/construccion.jpg`,
+    image: `${siteUrl}/images/casa-campestre-1-01.jpeg`,
     type: 'website',
   },
 };
@@ -133,7 +133,7 @@ export function createOrganizationSchema(): JsonLdObject {
     email: company.email,
     slogan: company.tagline,
     description: company.description,
-    areaServed: ['Barranquilla', 'Puerto Colombia', 'Soledad', 'Malambo', 'Galapa'],
+    areaServed: ['Barranquilla', 'Sabanagrande', 'Puerto Colombia', 'Soledad', 'Malambo', 'Galapa'],
     sameAs: [company.whatsapp],
     contactPoint: [
       {

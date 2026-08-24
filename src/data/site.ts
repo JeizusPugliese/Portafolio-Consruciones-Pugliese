@@ -119,7 +119,7 @@ export const offices: Office[] = [
   },
   {
     city: 'Área metropolitana',
-    detail: 'Atención en Soledad, Malambo, Galapa y sectores cercanos según el alcance de la obra.',
+    detail: 'Atención en Sabanagrande, Soledad, Malambo, Galapa y sectores cercanos según el alcance de la obra.',
   },
 ];
 

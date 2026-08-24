@@ -18,11 +18,11 @@ test.describe('Construcciones Pugliese production smoke', () => {
   test('renders the home page and navigates to portfolio detail', async ({ page }) => {
     await page.getByRole('link', { name: 'Portafolio' }).first().click();
     await expect(page).toHaveURL(/\/portafolio$/);
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('Casos de estudio');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('La Bonga');
 
-    await page.getByRole('link', { name: /Residencial Altavista/i }).first().click();
-    await expect(page).toHaveURL(/\/portafolio\/residencial-altavista$/);
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('Residencial Altavista');
+    await page.getByRole('link', { name: /Casa Campestre 1/i }).first().click();
+    await expect(page).toHaveURL(/\/portafolio\/casa-campestre-1$/);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Casa Campestre 1');
   });
 
   test('mobile menu opens and closes through a navigation action', async ({ page, isMobile }) => {
@@ -42,7 +42,7 @@ test.describe('Construcciones Pugliese production smoke', () => {
       '/',
       '/servicios',
       '/portafolio',
-      '/portafolio/residencial-altavista',
+      '/portafolio/casa-campestre-1',
       '/proceso',
       '/testimonios',
       '/nosotros',

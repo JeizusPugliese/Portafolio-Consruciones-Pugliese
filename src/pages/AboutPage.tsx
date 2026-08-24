@@ -12,7 +12,7 @@ export default function AboutPage() {
         eyebrow="Nosotros"
         title="Una firma construida sobre oficio, dirección técnica y confianza de largo plazo."
         description="Construcciones Pugliese combina trayectoria, control en obra y comunicación directa para acompañar proyectos donde la inversión exige método y respaldo."
-        image="/images/imagen 6.jpg"
+        image="/images/casa-campestre-1-07.jpeg"
         metrics={[
           { value: '1994', label: 'inicio de trayectoria' },
           { value: '280+', label: 'obras entregadas' },

@@ -11,10 +11,10 @@ describe('seo route registry', () => {
   });
 
   it('falls back to project metadata for project detail routes', () => {
-    const seo = getRouteSeo('/portafolio/residencial-altavista');
+    const seo = getRouteSeo('/portafolio/casa-campestre-1');
 
-    expect(seo.title).toContain('Residencial Altavista');
-    expect(seo.canonical).toBe('https://construccionespugliese.com/portafolio/residencial-altavista');
+    expect(seo.title).toContain('Casa Campestre 1');
+    expect(seo.canonical).toBe('https://construccionespugliese.com/portafolio/casa-campestre-1');
   });
 
   it('builds structured organization data with real contact channels', () => {

@@ -18,7 +18,7 @@ describe('ContactForm', () => {
       target: { value: '3001234567' },
     });
     fireEvent.change(screen.getByLabelText(/cuéntanos tu proyecto/i), {
-      target: { value: 'Necesitamos construir una sede industrial en Medellín.' },
+      target: { value: 'Necesitamos construir una casa campestre en Sabanagrande.' },
     });
     fireEvent.click(screen.getByRole('button', { name: /enviar por whatsapp/i }));
 

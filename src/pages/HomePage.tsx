@@ -29,7 +29,7 @@ export default function HomePage() {
     <>
       <section className="relative isolate overflow-hidden bg-ink-950 text-white">
         <OptimizedImage
-          src="/images/imagen5.jpg"
+          src="/images/casa-campestre-1-01.jpeg"
           alt=""
           priority
           aria-hidden="true"
@@ -101,7 +101,7 @@ export default function HomePage() {
                       </li>
                       <li className="flex items-center gap-2">
                         <MapPin size={16} className="text-sand-300" />
-                        Soledad, Malambo y Galapa
+                        Sabanagrande y municipios cercanos
                       </li>
                     </ul>
                   </article>
@@ -173,15 +173,15 @@ export default function HomePage() {
             <div>
               <SectionHeading
                 eyebrow="Portafolio"
-                title="Proyectos que transmiten estructura, criterio y un estándar visual mucho más alto."
-                description="Cada obra debe transmitir alcance, criterio técnico, control de riesgos y resultados verificables para que el cliente pueda decidir con confianza."
+                title="Casas y espacios campestres construidos en La Bonga, Sabanagrande."
+                description="Fotografías reales de viviendas, piscinas, kioscos, estructuras y zonas recreativas desarrolladas por nuestro equipo."
                 invert
               />
               <div className="surface-card-dark space-y-4 p-6">
                 <div className="flex items-start gap-3">
                   <BadgeCheck size={18} className="mt-1 text-sand-300" />
                   <p className="text-sm leading-7 text-white/72">
-                    Obras residenciales, empresariales, industriales e institucionales organizadas como casos de estudio, no como una galería sin criterio.
+                    Tres casas campestres y un sitio recreativo, organizados por proyecto para mostrar con claridad el proceso y el resultado de cada obra.
                   </p>
                 </div>
                 <Button to="/portafolio" variant="dark">
@@ -235,7 +235,7 @@ export default function HomePage() {
             <Reveal className="grid gap-5 sm:grid-cols-2">
               <div className="overflow-hidden rounded-[2rem] shadow-soft">
                 <OptimizedImage
-                  src="/images/construccion2.jpg"
+                  src="/images/casa-campestre-2-02.jpg"
                   alt="Proceso constructivo en obra de Construcciones Pugliese"
                   sizes="(min-width: 1024px) 42vw, 100vw"
                   loading="eager"
@@ -245,7 +245,7 @@ export default function HomePage() {
               <div className="space-y-5">
                 <div className="overflow-hidden rounded-[2rem] shadow-soft">
                   <OptimizedImage
-                    src="/images/imagen8.jpg"
+                    src="/images/casa-campestre-1-04.jpeg"
                     alt="Detalle arquitectónico de proyecto premium"
                     sizes="(min-width: 1024px) 22vw, 100vw"
                     loading="eager"
@@ -254,7 +254,7 @@ export default function HomePage() {
                 </div>
                 <div className="overflow-hidden rounded-[2rem] shadow-soft">
                   <OptimizedImage
-                    src="/images/imagen7.jpg"
+                    src="/images/sitio-recreativo-01.jpeg"
                     alt="Interior en construcción con acabados y estructura"
                     sizes="(min-width: 1024px) 22vw, 100vw"
                     loading="eager"

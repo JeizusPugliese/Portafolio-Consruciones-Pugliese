@@ -55,7 +55,7 @@ const faq: FaqItem[] = [
     category: 'General',
     question: '¿En qué ciudades pueden atender proyectos?',
     answer:
-      'Atendemos proyectos en Barranquilla y sus alrededores, incluyendo Puerto Colombia, Soledad, Malambo, Galapa y otros sectores cercanos según el alcance y la factibilidad de la obra.',
+      'Atendemos proyectos en Barranquilla y sus alrededores, incluyendo Sabanagrande, Puerto Colombia, Soledad, Malambo, Galapa y otros sectores cercanos según el alcance y la factibilidad de la obra.',
   },
 ];
 

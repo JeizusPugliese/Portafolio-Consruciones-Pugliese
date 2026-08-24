@@ -14,7 +14,7 @@ export default function ServicesPage() {
         eyebrow="Servicios"
         title="Capacidades integradas para proyectos que necesitan más que mano de obra."
         description="La propuesta de valor de Pugliese está en la combinación de dirección, criterio y ejecución. Cada servicio responde a un tipo de necesidad concreta y a una exigencia real de cliente."
-        image="/images/construccion.jpg"
+        image="/images/casa-campestre-2-03.jpg"
         metrics={[
           { value: '6', label: 'frentes de servicio' },
           { value: '30+', label: 'años de experiencia' },

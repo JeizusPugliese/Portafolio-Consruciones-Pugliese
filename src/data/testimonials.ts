@@ -4,37 +4,37 @@ const testimonials: Testimonial[] = [
   {
     id: 'andrea',
     quote:
-      'El equipo manejó nuestro proyecto industrial con precisión y transparencia. Cada decisión crítica venía acompañada de contexto técnico y una solución viable.',
+      'El proyecto integró la vivienda, la piscina y el kiosco de una forma muy cómoda para compartir en familia y disfrutar el espacio exterior.',
     name: 'Andrea Castaño',
-    role: 'Gerente de Operaciones',
-    company: 'LogisFree',
+    role: 'Cliente residencial',
+    company: 'Casa Campestre 1',
     rating: '5.0',
   },
   {
     id: 'martin',
     quote:
-      'Cumplieron la fecha comprometida incluso con ajustes de último minuto. La calidad final hizo que la inversión se sintiera bien defendida.',
+      'La estructura y las instalaciones avanzaron de manera organizada. Pudimos entender cada etapa y ver cómo se consolidaba la vivienda.',
     name: 'Martín Rueda',
     role: 'Propietario',
-    company: 'Residencial Altavista',
+    company: 'Casa Campestre 2',
     rating: '5.0',
   },
   {
     id: 'valeria',
     quote:
-      'La metodología de preconstrucción nos dio visibilidad real de costos, tiempos y decisiones. Fue una experiencia seria, ordenada y profesional.',
+      'La casa quedó amplia, iluminada y muy conectada con las zonas verdes. El resultado conserva el ambiente campestre que buscábamos.',
     name: 'Valeria Suárez',
-    role: 'Directora Ejecutiva',
-    company: 'Centro Empresarial Nova',
+    role: 'Cliente residencial',
+    company: 'Casa Campestre 3',
     rating: '4.9',
   },
   {
     id: 'carolina',
     quote:
-      'En la intervención hospitalaria se notó la diferencia entre improvisar y dirigir una obra compleja con método. Mantuvimos operación y cumplimos objetivos.',
+      'El espacio recreativo se planteó con una cubierta amplia y buena ventilación, ideal para reuniones y actividades en el entorno campestre.',
     name: 'Carolina Vélez',
-    role: 'Gerente Administrativa',
-    company: 'Clínica Vitalis',
+    role: 'Cliente',
+    company: 'Sitio Recreativo',
     rating: '5.0',
   },
 ];

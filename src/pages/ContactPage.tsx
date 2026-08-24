@@ -12,7 +12,7 @@ export default function ContactPage() {
         eyebrow="Contacto"
         title="Una conversación bien enfocada ahorra tiempo, reduce ruido y mejora el inicio del proyecto."
         description="Comparte el contexto de tu proyecto y recibe una primera orientación sobre alcance, prioridades, presupuesto estimado y próximos pasos."
-        image="/images/construccion.jpg"
+        image="/images/casa-campestre-1-01.jpeg"
         metrics={[
           { value: '24h', label: 'respuesta inicial' },
           { value: '3', label: 'ciudades base' },

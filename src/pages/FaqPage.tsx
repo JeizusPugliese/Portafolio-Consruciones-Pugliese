@@ -14,7 +14,7 @@ export default function FaqPage() {
         eyebrow="FAQ"
         title="Preguntas que ayudan a tomar una decisión con más claridad y menos fricción."
         description="Respuestas claras sobre alcance, presupuesto, tiempos, garantías y seguimiento para iniciar una conversación con mejor información."
-        image="/images/imagen8.jpg"
+        image="/images/sitio-recreativo-01.jpeg"
         metrics={[
           { value: '8', label: 'preguntas clave' },
           { value: '4', label: 'categorías' },
