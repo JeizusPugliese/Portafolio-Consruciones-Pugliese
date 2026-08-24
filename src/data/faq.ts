@@ -55,7 +55,7 @@ const faq: FaqItem[] = [
     category: 'General',
     question: '¿En qué ciudades pueden atender proyectos?',
     answer:
-      'Actualmente la empresa atiende oportunidades en Medellín, Bogotá y Buenos Aires, además de proyectos puntuales en otras ciudades según alcance y factibilidad.',
+      'Atendemos proyectos en Barranquilla y sus alrededores, incluyendo Puerto Colombia, Soledad, Malambo, Galapa y otros sectores cercanos según el alcance y la factibilidad de la obra.',
   },
 ];
 

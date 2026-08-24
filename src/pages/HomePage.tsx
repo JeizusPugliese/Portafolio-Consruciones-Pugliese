@@ -93,15 +93,15 @@ export default function HomePage() {
                     <ul className="mt-4 space-y-3 text-sm text-white/74">
                       <li className="flex items-center gap-2">
                         <MapPin size={16} className="text-sand-300" />
-                        Medellín
+                        Barranquilla
                       </li>
                       <li className="flex items-center gap-2">
                         <MapPin size={16} className="text-sand-300" />
-                        Bogotá
+                        Puerto Colombia
                       </li>
                       <li className="flex items-center gap-2">
                         <MapPin size={16} className="text-sand-300" />
-                        Buenos Aires
+                        Soledad, Malambo y Galapa
                       </li>
                     </ul>
                   </article>

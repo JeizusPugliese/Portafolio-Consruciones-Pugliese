@@ -133,7 +133,7 @@ export function createOrganizationSchema(): JsonLdObject {
     email: company.email,
     slogan: company.tagline,
     description: company.description,
-    areaServed: ['Medellín', 'Bogotá', 'Buenos Aires'],
+    areaServed: ['Barranquilla', 'Puerto Colombia', 'Soledad', 'Malambo', 'Galapa'],
     sameAs: [company.whatsapp],
     contactPoint: [
       {

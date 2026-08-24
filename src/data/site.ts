@@ -110,16 +110,16 @@ export const contactChannels: ContactChannel[] = [
 
 export const offices: Office[] = [
   {
-    city: 'Medellín',
-    detail: 'Operación y coordinación de proyectos institucionales y comerciales.',
+    city: 'Barranquilla',
+    detail: 'Base principal para la atención, dirección y coordinación de proyectos.',
   },
   {
-    city: 'Bogotá',
-    detail: 'Atención a desarrollos corporativos, residenciales y de expansión empresarial.',
+    city: 'Puerto Colombia',
+    detail: 'Cobertura de proyectos residenciales, casas campestres y desarrollos costeros.',
   },
   {
-    city: 'Buenos Aires',
-    detail: 'Acompañamiento regional para obras residenciales premium e industria liviana.',
+    city: 'Área metropolitana',
+    detail: 'Atención en Soledad, Malambo, Galapa y sectores cercanos según el alcance de la obra.',
   },
 ];
 

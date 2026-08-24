@@ -36,4 +36,42 @@ test.describe('Construcciones Pugliese production smoke', () => {
     await expect(page).toHaveURL(/\/contacto$/);
     await expect(page.getByRole('heading', { level: 1 })).toContainText('conversación bien enfocada');
   });
+
+  test('all public routes fit mobile, tablet and desktop screens', async ({ page }) => {
+    const routes = [
+      '/',
+      '/servicios',
+      '/portafolio',
+      '/portafolio/residencial-altavista',
+      '/proceso',
+      '/testimonios',
+      '/nosotros',
+      '/faq',
+      '/contacto',
+    ];
+    const viewports = [
+      { width: 320, height: 700 },
+      { width: 393, height: 852 },
+      { width: 768, height: 1024 },
+      { width: 1440, height: 900 },
+    ];
+
+    for (const viewport of viewports) {
+      await page.setViewportSize(viewport);
+
+      for (const route of routes) {
+        await page.goto(route);
+        await expect(page.locator('#root')).not.toBeEmpty();
+        await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+
+        const hasHorizontalOverflow = await page.evaluate(
+          () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
+        );
+        expect(
+          hasHorizontalOverflow,
+          `${route} overflows horizontally at ${viewport.width}px`,
+        ).toBe(false);
+      }
+    }
+  });
 });

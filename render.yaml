@@ -6,10 +6,12 @@ services:
     buildCommand: npm ci && npm run build
     staticPublishPath: ./dist
     autoDeploy: true
+    # Fallback de SPA: Render entrega index.html para rutas como /servicios,
+    # y React Router decide qué página debe mostrarse sin cambiar la URL.
     routes:
       - type: rewrite
-        source: /*
-        destination: /index.html
+        source: "/*"
+        destination: "/index.html"
     headers:
       - path: /assets/*
         name: Cache-Control
